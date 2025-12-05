@@ -161,7 +161,7 @@
 		<error_prone_annotations.version>2.45.0</error_prone_annotations.version>
 		<forbiddenapis.version>3.10</forbiddenapis.version>
 		<jacoco.version>0.8.10</jacoco.version>
-		<jackson.version>2.14.3</jackson.version>
+		<jackson.version>2.20.1</jackson.version>
 		<jakarta.annotation-api.version>2.1.1</jakarta.annotation-api.version>
 		<jakarta.el.version>4.0.2</jakarta.el.version>
 		<jakarta.el-api.version>5.0.1</jakarta.el-api.version>
